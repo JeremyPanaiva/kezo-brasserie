@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeremypanaiva.github.io/kezo-brasserie/sitemap.xml

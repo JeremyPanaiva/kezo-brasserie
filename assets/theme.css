@@ -1,0 +1,14 @@
+/* Généré par scripts/build.py depuis restaurant.json > theme. Ne pas modifier ici. */
+:root { --gold: #EC8A50; --gold-soft: #F4A87A; --gold-deep: #A84E1B; --on-gold: #16171B; --ink: #1B1C20; --muted-l: #5C5852; --cream-2: #FFFCF7; --line-l: rgba(27, 28, 32, .14); --photo-text: #F3EEE6; --f-display: "Instrument Serif", Georgia, serif; --f-text: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif; --night: #16171B; --night-2: #1E2026; --night-3: #282B33; --cream: #F3EEE6; --muted-d: #ADA89F; --accent: #EC8A50; --ok: #7BC47F; --line-d: rgba(243, 238, 230, .14); --bg-rgb: 22, 23, 27; --card-rgb: 30, 32, 38; --paper: #F3EEE6; }
+:root[data-theme="light"] { --night: #F4F0E9; --night-2: #FFFCF7; --night-3: #E8E2D7; --cream: #1B1C20; --muted-d: #5C5852; --accent: #A84E1B; --ok: #2F8F3E; --line-d: rgba(27, 28, 32, .14); --bg-rgb: 244, 240, 233; --card-rgb: 255, 252, 247; --paper: #ECE5D8; color-scheme: light; }
+/* l'ouverture (photo) et la barre du haut transparente restent sombres en thème clair */
+:root[data-theme="light"] .hero,
+:root[data-theme="light"] .topbar:not(.is-solid),
+:root[data-theme="light"] .lightbox { --night: #16171B; --night-2: #1E2026; --night-3: #282B33; --cream: #F3EEE6; --muted-d: #ADA89F; --accent: #EC8A50; --ok: #7BC47F; --line-d: rgba(243, 238, 230, .14); --bg-rgb: 22, 23, 27; --card-rgb: 30, 32, 38; --paper: #F3EEE6; color: var(--cream); }
+:root[data-theme="light"] .hero { background: var(--night); }
+@media (max-width: 959px) {
+  :root[data-theme="light"] #savoir-faire { --night: #16171B; --night-2: #1E2026; --night-3: #282B33; --cream: #F3EEE6; --muted-d: #ADA89F; --accent: #EC8A50; --ok: #7BC47F; --line-d: rgba(243, 238, 230, .14); --bg-rgb: 22, 23, 27; --card-rgb: 30, 32, 38; --paper: #F3EEE6; background: var(--night); color: var(--cream); }
+}
+:root[data-theme="light"] .geste-count { color: var(--photo-text); }
+:root[data-theme="light"] .geste-count b { color: var(--gold); }
+:root[data-theme="light"] .menu .badge, :root[data-theme="light"] .dish-card .badge { color: var(--on-gold); }
